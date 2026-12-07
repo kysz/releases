@@ -3,6 +3,25 @@
     <channel>
         <title>Planotion</title>
         <item>
+            <title>1.6.0</title>
+            <pubDate>Sun, 06 Dec 2026 19:19:57 -0800</pubDate>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Turn calendar groups into buckets, and open tasks in Notion from a bucket.
+
+- **Convert to Bucket.** Turn a group on the calendar into a mixed-project bucket from its menu.
+- **Open in Notion from buckets.** Task rows on a bucket card now have an Open in Notion action.
+
+Fixes
+
+- Menus opened from a card now use a solid appearance.
+- List rows re-measure when their height changes after a drag, so rows no longer overlap or leave gaps.
+- The sidebar shows a single hovered or drop-target row, so fast mouse moves can't leave stale highlights.
+]]></description>
+            <enclosure url="https://github.com/kysz/releases/releases/download/planotion-v1.6.0/Planotion-1.6.0.zip" length="4801013" type="application/octet-stream" sparkle:edSignature="F34cr6bsYQK0YsAf2kbqlFFwAzOrpy7LrOqwRFAJuu/3yqpzp+VBRSI0w9OnaT7i7ObPeVzPf2CxlEQS4BqPAg=="/>
+        </item>
+        <item>
             <title>1.5.2</title>
             <pubDate>Sat, 05 Dec 2026 13:19:10 -0800</pubDate>
             <sparkle:version>10</sparkle:version>
